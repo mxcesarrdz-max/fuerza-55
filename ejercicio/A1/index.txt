@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+2:"/fuerza-55/_next/static/chunks/1tanldiay_b76.js"
+3:"/fuerza-55/_next/static/chunks/33r-09uiqj080.js"
+4:"/fuerza-55/_next/static/chunks/0q9rc8v17fid_.js"
+5:I[49830,["$2","$3","$4"],"default"]
+6:I[39756,["$2","$3","$4"],"default"]
+7:I[37457,["$2","$3","$4"],"default"]
+d:I[97367,["$2","$3","$4"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2","$3","$4"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2","$3","$4"],"$13"]
+16:I[68027,["$2","$3","$4"],"default",1]
+:HL["/fuerza-55/_next/static/chunks/2dv6mzyx1t_l_.css","style"]
+:HL["/fuerza-55/_next/static/media/066ba92c8fc1c222-s.p.3lj349bs9hfu1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fuerza-55/_next/static/media/191d227036512e10-s.p.0hs6q6udzld4a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fuerza-55/_next/static/media/2da4f60ed3b00b11-s.p.0xxdg0o7uh536.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fuerza-55/_next/static/media/8cccf984c8510bbf-s.p.2li_3lqay9qjq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fuerza-55/_next/static/media/bf56aec03b6c512f-s.p.2-6hkzwn24m5-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+9:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lc",[["$","script","script-0",{"src":"/fuerza-55/_next/static/chunks/2gvvf7t7uko8j.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":{"n":"key","t":"d","k":"A1","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qb"}]]
+8:[["children",{"s":"ejercicio","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qa"}]]
+0:{"P":null,"c":["","ejercicio","A1",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/fuerza-55/_next/static/chunks/2dv6mzyx1t_l_.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/fuerza-55/_next/static/chunks/1tanldiay_b76.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/fuerza-55/_next/static/chunks/33r-09uiqj080.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/fuerza-55/_next/static/chunks/0q9rc8v17fid_.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es-MX","data-theme":"oscuro","className":"kC57NW_variable xGT10G_variable","suppressHydrationWarning":true,"children":["$","body",null,{"className":"min-h-dvh antialiased","children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/fuerza-55/_next/static/chunks/2dv6mzyx1t_l_.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"6biuCCDQIqJieUS8Ec0wM"}
+17:"/fuerza-55/_next/static/chunks/2gvvf7t7uko8j.js"
+18:I[49542,["$2","$3","$4","$17"],"default"]
+9:C
+c:["$","$L18",null,{"exerciseKey":"A1"}]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#0f1114"}]]
+19:I[27201,["$2","$3","$4"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"Los Mamados"}],["$","meta","1",{"name":"description","content":"Tu plan de 12 semanas para recuperar músculo: entreno, comida, análisis y coach."}],["$","link","2",{"rel":"manifest","href":"/fuerza-55/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"Los Mamados"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","link","6",{"rel":"icon","href":"/fuerza-55/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","7",{"rel":"apple-touch-icon","href":"/fuerza-55/icons/apple-touch-icon.png"}],["$","$L19","8",{}]]

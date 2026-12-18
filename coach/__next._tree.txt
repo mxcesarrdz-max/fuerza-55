@@ -1,0 +1,9 @@
+:HL["/fuerza-55/_next/static/chunks/2dv6mzyx1t_l_.css","style"]
+:HL["/fuerza-55/_next/static/media/066ba92c8fc1c222-s.p.3lj349bs9hfu1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fuerza-55/_next/static/media/191d227036512e10-s.p.0hs6q6udzld4a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fuerza-55/_next/static/media/2da4f60ed3b00b11-s.p.0xxdg0o7uh536.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fuerza-55/_next/static/media/8cccf984c8510bbf-s.p.2li_3lqay9qjq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fuerza-55/_next/static/media/bf56aec03b6c512f-s.p.2-6hkzwn24m5-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"coach","h":96,"c":"$Q2"}]]
+0:{"b":"6biuCCDQIqJieUS8Ec0wM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

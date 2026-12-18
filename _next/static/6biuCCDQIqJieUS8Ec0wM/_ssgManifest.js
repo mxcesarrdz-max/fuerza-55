@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fejercicio\u002F[key]","\u002Freceta\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
